@@ -1,30 +1,41 @@
 # Software Engineering Interview Preparation
 
-A practical, community-friendly roadmap for learning software engineering concepts and preparing for technical interviews.
+A free, open-source **software engineering interview preparation** roadmap with practical explanations, coding exercises, runnable examples, and curated learning resources. Learn core computer science, Java, Spring Boot, Python, JavaScript, React, Node.js, databases, data structures and algorithms (DSA), system design, cloud/DevOps, and AI/LLM engineering.
 
-This repository focuses on **clear explanations, runnable examples, problem-solving patterns, and reliable learning resources** across frontend, backend, databases, computer science, system design, cloud, and AI engineering.
+Whether you are a student, a self-taught developer, or an experienced engineer preparing for technical interviews, use this repository to build understanding—not memorize isolated answers.
 
-> This is a public learning resource. It contains original educational material and general examples—not private interview notes, confidential company questions, or proprietary content.
+> **Content policy:** This is an independent public learning project. Contributions should be original, accurate, and educational. Do not submit private interview notes, confidential company questions, copyrighted question dumps, personal data, or proprietary material.
 
-## Who is this for?
+## Contents
 
-- Students and beginners building software engineering fundamentals.
-- Developers preparing for junior, mid-level, and senior engineering interviews.
-- Engineers revising languages, frameworks, data structures, and system design.
-- Open-source contributors who want to improve technical documentation and examples.
+- [Who this is for](#who-this-is-for)
+- [Topics covered](#topics-covered)
+- [Learning roadmap](ROADMAP.md)
+- [Repository structure](#repository-structure)
+- [How to study](#how-to-study)
+- [Contributing](#contributing)
+- [Code of conduct](CODE_OF_CONDUCT.md)
+- [License](#license)
 
-## Topics
+## Who this is for
 
-| Area | What you'll find |
+- Students and beginners learning software engineering fundamentals.
+- Developers preparing for junior, mid-level, and senior technical interviews.
+- Backend and frontend engineers revising frameworks and architecture.
+- Contributors who want to improve open-source technical learning material.
+
+## Topics covered
+
+| Topic | Subjects |
 |---|---|
 | Programming languages | Java, Python, JavaScript |
-| Frontend development | React, Next.js, HTML, CSS |
+| Frontend development | React, Next.js, HTML, CSS, browser fundamentals |
 | Backend development | Spring Boot, Node.js, FastAPI, REST APIs, microservices |
-| Databases | SQL, PostgreSQL, MongoDB, Redis |
+| Databases | SQL, PostgreSQL, MongoDB, Redis, indexing, transactions |
 | Computer science | Data structures, algorithms, OOP, operating systems, networking |
-| System design | Scalability, caching, messaging, reliability, architecture |
-| Cloud and DevOps | AWS fundamentals, Docker, Kubernetes, CI/CD |
-| AI engineering | LLM integration, embeddings, RAG, vector databases, evaluation |
+| System design | API design, scalability, caching, queues, consistency, reliability |
+| Cloud and DevOps | AWS fundamentals, Docker, Kubernetes, CI/CD, monitoring |
+| AI and LLM engineering | LLM integration, prompt design, embeddings, RAG, vector databases, evaluation |
 
 ## Repository structure
 
@@ -57,39 +68,35 @@ This repository focuses on **clear explanations, runnable examples, problem-solv
 └── resources/
 ```
 
-## How to use this repository
+Each topic directory contains or will contain its own guide and examples. New material is added incrementally; a directory is not a promise that every topic is already complete.
 
-1. Choose a topic based on your current learning goal.
-2. Read the concept notes and understand the trade-offs—not just definitions.
-3. Run the examples locally and experiment with edge cases.
-4. Solve the practice problems before reading suggested solutions.
-5. Revisit topics and add notes when your understanding improves.
+## How to study
 
-## Learning approach
+1. Follow the [learning roadmap](ROADMAP.md), or choose a topic relevant to your goals.
+2. Understand the concept and its trade-offs rather than memorizing definitions.
+3. Run the examples and experiment with edge cases.
+4. Attempt exercises before looking at a solution.
+5. Explain the approach in your own words and revisit weak areas.
 
-Where practical, each topic should include:
+## What good topic content looks like
 
-- **Concepts:** concise explanations, terminology, and diagrams.
+Where practical, a topic guide should include:
+
+- **Concepts:** accurate explanations, terminology, and diagrams.
 - **Examples:** readable, runnable code with meaningful names.
-- **Trade-offs:** when to use an approach and when not to.
-- **Interview practice:** original practice questions with reasoned answers.
-- **Further reading:** official documentation and trustworthy references.
+- **Trade-offs:** when an approach is useful and its limitations.
+- **Practice:** original questions, exercises, constraints, and worked solutions.
+- **Complexity:** time and space analysis for algorithms where applicable.
+- **References:** official documentation and trustworthy further reading.
 
 ## Contributing
 
-Contributions are welcome! You can improve explanations, fix errors, add examples, propose practice problems, or improve documentation.
-
-1. Open an issue to discuss a substantial change.
-2. Fork the repository and create a focused branch.
-3. Make sure examples are accurate and, where possible, tested.
-4. Submit a pull request with a clear description.
-
-Please keep contributions respectful, technically accurate, and useful to learners at different experience levels. Do not submit confidential interview materials, copyrighted question dumps, personal data, or proprietary company information.
+Contributions are welcome: correct an explanation, add a tested example, improve a roadmap, or propose an original exercise. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Disclaimer
 
-This repository is an independent educational project. It is not affiliated with or endorsed by any employer, recruiter, or interview platform. Interview processes vary; studying these topics does not guarantee a job or interview outcome.
+This is an independent educational project and is not affiliated with or endorsed by any employer, recruiter, interview platform, or technology vendor. Interview processes vary; studying these topics does not guarantee an interview or job outcome. Product and company names are used only to identify technologies and remain the property of their respective owners.
 
 ## License
 
-Unless a file states otherwise, the educational content in this repository is made available under the [MIT License](LICENSE). Third-party names and trademarks belong to their respective owners.
+Unless a file states otherwise, repository content is made available under the [MIT License](LICENSE). Third-party content, if any, remains subject to its own license and attribution requirements.
