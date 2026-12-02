@@ -1,0 +1,32 @@
+name: New topic or learning resource
+description: Suggest an original topic, guide, or exercise
+title: "[Content request]: "
+labels: ["enhancement", "content"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+      placeholder: Java concurrency
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: What should learners gain?
+      description: Describe the learning goal and intended audience.
+    validations:
+      required: true
+  - type: textarea
+    id: outline
+    attributes:
+      label: Suggested outline or examples
+    validations:
+      required: false
+  - type: checkboxes
+    id: originality
+    attributes:
+      label: Content policy
+      options:
+        - label: This proposal is based on original educational material and does not disclose confidential interview content.
+          required: true
